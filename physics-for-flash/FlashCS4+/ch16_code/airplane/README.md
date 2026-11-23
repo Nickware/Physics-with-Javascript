@@ -202,6 +202,8 @@ La versión Flash y la versión JavaScript no deben compararse únicamente por s
 
 ## Estrategia de migración
 
+La migración propuesta se documenta en [`docs/README.md`](docs/README.md).
+
 ### Ruta recomendada
 
 La ruta más apropiada para conservar el carácter didáctico es **TypeScript + Three.js**:
